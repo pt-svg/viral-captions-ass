@@ -1,0 +1,10 @@
+{
+  "name": "viral-captions-ass",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Animated viral-style captions as ASS subtitles with safe-area fitting and ffmpeg frame verification. Zero dependencies.",
+  "license": "MIT",
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" },
+  "keywords": ["captions", "subtitles", "ass", "ffmpeg", "video", "short-form", "tiktok", "reels"]
+}
