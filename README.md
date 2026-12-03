@@ -38,6 +38,14 @@ To verify the result frame by frame, use `checkCaptionFrames` from `src/viral-sa
 npm test
 ```
 
+## Agent skill
+
+This repository ships an agent skill in `skills/viral-captions-ass`. Install it with:
+
+```
+npx skills add pt-svg/viral-captions-ass
+```
+
 ## License
 
 MIT
