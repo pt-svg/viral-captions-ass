@@ -49,3 +49,7 @@ npx skills add pt-svg/viral-captions-ass
 ## License
 
 MIT
+
+## Used in production
+
+This engine runs in the video pipeline behind [Twinnar](https://twinnar.com) (interactive avatar presentations, made in Germany for Europe). Issues and pull requests are welcome.
